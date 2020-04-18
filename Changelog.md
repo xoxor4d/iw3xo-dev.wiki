@@ -1,8 +1,22 @@
 ## Build List
-[[3262]](#3262) - [[3214]](#3214)
+[[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+
+<a name="3284"></a>
+## Build [[3284]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3284)
+__[General]__
+> * Fixed font size issues  
+> * Borderless fullscreen (r_noborder + vid_xpos/ypos 0) (c) IW4x  
+
+__[Movement]__
+> * pm_debug_drawAxis [Draw axial information (Axis/Fps Zones)]  
+> * pm_debug_drawAxis_radius [Radius of axis/zones circle]  
+> * pm_debug_drawAxis_height [Height offset (from player origin)]  
+> * pm_debug_drawAxis_col125/250/333 [Color of zone]  
+
+---
 
 <a name="3262"></a>
-## Build 3262
+## Build [[3262]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3262)
 __[Map-Export]__
 > * Fixed some texture scale issues  
 > * Fixed some texture scale issues  
@@ -24,7 +38,7 @@ __[UI]__
 ---
 
 <a name="3214"></a>
-## Build 3214
+## Build [[3214]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3214)
 __[Map-Export]__
 > * Fixed an access violation that could occur while getting brush indices from clipmap->leafbrushNodes[node].data.leaf.brushes (unfinished but fixes it for now)  
 > * Added brushmodel support
