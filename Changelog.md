@@ -1,5 +1,31 @@
 ## Build List
-[[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+[[3333]](#3333) - [[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+
+<a name="3333"></a>
+## Build [[3333]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3333)
+__[General]__
+> * Increased asset pools (c) IW4x
+> * Usage of <xo_shaderoverlay> now disables <r_glow_allowed>
+> * Refactoring
+
+
+__[Renderer]__
+> * r_d3d9ex [enables extended dx9 interface (on by default)] (c) IW4x
+> * Fixed invalid sampler crashes when drawing debug polygons
+> * Increased performance when using unlit debug polygons (r_drawCollision_polyLit 0)
+
+
+__[Map Export]__
+> * fixed brushmodel exporting
+> * now skipping brushes with more then 128 points
+> * play with <mapexport_brushEpsilon1/2> and <mapexport_brushMinSize> to export smaller but prob. invalid brushes
+
+
+__[Console]__
+> * fixed matchbox-values
+> * re-added dvars <xo_conhintBoxTxtColor ...>
+
+---
 
 <a name="3284"></a>
 ## Build [[3284]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3284)
