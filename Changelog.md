@@ -1,5 +1,28 @@
 ## Build List
-[[3333]](#3333) - [[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+[[3369]](#3369) - [[3333]](#3333) - [[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+
+<a name="3369"></a>
+## Build [[3369]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3369)
+__[General]__
+> * shortcut ALT + Enter now works without developer mode
+> * some dvar mins/maxs have been changed (mainly collision and shader dvars)
+> * collision hud now uses the correct dvar to determine its color
+> * fixed a visual issue with weapon bullet spread
+> * some changes to dvar mins and maxs (mostly postfx shaders and debug collision)
+
+__[Menus]__
+> * rawfile menu loading [/menu_loadlist_raw <menulist_name.txt>] (needs fs_usedevdir enabled)
+> * open any loaded menu by name [/menu_open <menu_name>, /menu_open_ingame <menu_name>]
+> * close any loaded menu by name [/menu_closebyname <menu_name>]
+> * Menu Exporter [/menu_export, /menu_list ...] ((c) SheepWizard)
+> * menu_loadlist_raw no longer drops the player when it was unable to find specified menu
+
+__[Menus]__
+> * implemented ImGui (currently needs <r_d3d9ex> to be enabled)
+> * theres now a devgui for most of the dvars that where added [/devgui]
+> * imgui demo menu [/devgui_demo]
+
+---
 
 <a name="3333"></a>
 ## Build [[3333]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3333)
