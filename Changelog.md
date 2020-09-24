@@ -1,5 +1,30 @@
 ## Build List
-[[3369]](#3369) - [[3333]](#3333) - [[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+[[3386]](#3386) - [[3369]](#3369) - [[3333]](#3333) - [[3284]](#3284) - [[3262]](#3262) - [[3214]](#3214)
+
+<a name="3386"></a>
+## Build [[3386]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3386)
+__[General]__
+> * Added dvar r_aspectRatio_custom (21:9 = 2.333) -> Use r_aspectRatio "custom" to enable
+> * Automatically load xcommon_iw3xo_addon.ff if found in zone/language (user fastfile to overwrite loaded assets)
+> * cubeMapShot command fixed (disable r_smp_backend when using it)
+
+__[Map Export]__
+> * Fixed brush indices drawing when using r_drawCollision_brushIndexVisible
+> * Minor fixes to texture scaling when exporting maps
+> * Use dvar mapexport_brush5Sides to export brushes with only 5 sides
+> * All IW3xo created files will now be placed in their respective directories in root/iw3xo/
+
+__[ImGui / Ocean Shader]__
+> * Implemented Ocean tab to tweak ocean shader settings in realtime
+> * Use the export button to export shader settings
+> * Shaders needs preprocessor #define USE_CUSTOM_CONSTANTS for this to work
+> * Visit https://xoxor4d.github.io/projects/cod4-ocean/
+
+__[Shader Overlays]__
+> * xo_shaderoverlay can now be set to custom (define postfx material with xo_shaderoverlay_custom)
+> * Added dvar xo_shaderdbg_matrix to debug transformation matrices
+
+---
 
 <a name="3369"></a>
 ## Build [[3369]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3369)
