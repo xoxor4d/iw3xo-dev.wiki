@@ -1,3 +1,50 @@
+<a name="3410"></a>
+## Build [[3410]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3410)
+### __[Dependencies]__
+> * added [imgui_md](https://github.com/mekhontsev/imgui_md)
+> * added [dxsdk](https://github.com/devKlausS/dxsdk)
+
+### __[General]__
+> * added "_Client" module
+> * added "_Renderer" module
+> * added "Mvm" module
+> * cleanup and refactoring
+
+### __[Common]__
+> * increased Hunk
+> * increased Gmem
+
+### __[Rendering / Shaders]__
+> * proper d3d implementation 
+> * devgui no longer needs r_d3d9ex enabled ^
+> * minor fixes for shader overlays
+> * sampler.resolvedPostSun now includes the latest frame with filmtweaks/visions
+> * added dvar "r_debugShaderTexcoord" :: show world and model uv's / texcoords
+> * added dvar "r_dumpShaders" :: dump shader binaries at runtime
+> * added dvar"r_wireframe_xmodels" and "r_wireframe_world" :: make xmodels / world surfaces use the wireframe technique (use r_clear and r_clearcolor to manipulate filling-colors)
+> * added dvar "r_cullWorld" and "r_cullEntities" to disable culling :: can be useful for vertex manipulating shaders (latched dvars, requires a vid_restart)
+> * added dvar "r_drawDynents" :: disable drawing of dynamic entities
+> * added dvars to increase rendering buffers such as skinnedCache, smodelCache and various others ("r_buf_" :: make sure to disable r_fastSkin when rocking custom sizes :: r_fastSkin disabled by default)
+> * R_MAX_SKINNED_CACHE_VERTICES and TEMP_SKIN_BUF_SIZE warnings are now dynamic and adjust to their respective buffer sizes ^
+
+### __[Moviemaking]__
+> * fixed an out of memory error when trying to take screenshots with R_TakeScreenshot when using heavy mods
+> * fixed cl_avidemo screenshots being black (iw3mvm support)
+> * added dvar "cl_avidemo_streams" :: same as iw3mvm mvm_streams but with customization options :: "cl_avidemo_streams_" (iw3mvm support)
+> * added dvar "cl_pause_demo" :: pause demo's
+
+### __[Movement]__
+> * added dvar "pm_terrainEdgeBounces" :: allow terrainEdges to be bounceable (somewhat mimics console behavior)
+
+### __[DevGui]__
+> * movement tweaks :: moved hud and CGaz settings into the debug tab 
+
+### __[Menu]__
+> * eyes (ui_eyes_position, ui_eyes_size, ui_eyes_alpha) :>
+> * proper changelog gui (symbiosis between ImGui and cod4 menus)
+
+---
+
 <a name="3386"></a>
 ## Build [[3386]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3386)
 ### __[General]__
