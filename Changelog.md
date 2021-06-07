@@ -1,30 +1,33 @@
-<a name="3410"></a>
-## Build [[3410]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3410)
+<a name="3419"></a>
+## Build [[3419]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3419)
 ### __[Dependencies]__
 > * added [imgui_md](https://github.com/mekhontsev/imgui_md)
 > * added [dxsdk](https://github.com/devKlausS/dxsdk)
+> * added [WinHttpClient](https://github.com/Goblenus/WinHttpClient)
 
 ### __[General]__
 > * added "_Client" module
 > * added "_Renderer" module
 > * added "Mvm" module
 > * cleanup and refactoring
+> * automatically load reshade.dll if placed in "iw3xo\bin\"
+> * automatically load iw3mvm.dll if placed in "iw3xo\bin\" and dvar "load_iw3mvm" is enabled
 
 ### __[Common]__
 > * increased Hunk
 > * increased Gmem
 
 ### __[Rendering / Shaders]__
-> * proper d3d implementation 
+> * proper d3d9 implementation 
 > * devgui no longer needs r_d3d9ex enabled ^
 > * minor fixes for shader overlays
 > * sampler.resolvedPostSun now includes the latest frame with filmtweaks/visions
 > * added dvar "r_debugShaderTexcoord" :: show world and model uv's / texcoords
-> * added dvar "r_dumpShaders" :: dump shader binaries at runtime
-> * added dvar"r_wireframe_xmodels" and "r_wireframe_world" :: make xmodels / world surfaces use the wireframe technique (use r_clear and r_clearcolor to manipulate filling-colors)
+> * added dvar "r_dumpShaders" :: dump shader binaries at runtime (to iw3xo\shader_dump)
+> * added dvar "r_wireframe_xmodels" and "r_wireframe_world" :: draw xmodels / world surfaces  using their wireframe technique (use r_clear and r_clearcolor to manipulate filling-colors)
 > * added dvar "r_cullWorld" and "r_cullEntities" to disable culling :: can be useful for vertex manipulating shaders (latched dvars, requires a vid_restart)
 > * added dvar "r_drawDynents" :: disable drawing of dynamic entities
-> * added dvars to increase rendering buffers such as skinnedCache, smodelCache and various others ("r_buf_" :: make sure to disable r_fastSkin when rocking custom sizes :: r_fastSkin disabled by default)
+> * added dvars to increase rendering buffers such as skinnedCache, smodelCache and various others ("r_buf_" :: make sure to disable r_fastSkin when rocking custom sizes :: disabled by default)
 > * R_MAX_SKINNED_CACHE_VERTICES and TEMP_SKIN_BUF_SIZE warnings are now dynamic and adjust to their respective buffer sizes ^
 
 ### __[Moviemaking]__
@@ -38,10 +41,14 @@
 
 ### __[DevGui]__
 > * movement tweaks :: moved hud and CGaz settings into the debug tab 
+> * map export :: added a few notes on what needs to be done in order to export maps
+> * menu :: added highlight dvars
+> * ImGui now uses [OpenSans](https://fonts.google.com/specimen/Open+Sans)
 
 ### __[Menu]__
 > * eyes (ui_eyes_position, ui_eyes_size, ui_eyes_alpha) :>
 > * proper changelog gui (symbiosis between ImGui and cod4 menus)
+> * latest changelog will be pulled once on startup (from https://raw.githubusercontent.com/wiki/xoxor4d/iw3xo-dev/Changelog.md)
 
 ---
 
