@@ -1,5 +1,5 @@
-<a name="3419"></a>
-## Build [[3419]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3419)
+<a name="3421"></a>
+## Build [[3421]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3421)
 ### __[Dependencies]__
 > * added [imgui_md](https://github.com/mekhontsev/imgui_md)
 > * added [dxsdk](https://github.com/devKlausS/dxsdk)
@@ -12,6 +12,7 @@
 > * cleanup and refactoring
 > * automatically load reshade.dll if placed in "iw3xo\bin\"
 > * automatically load iw3mvm.dll if placed in "iw3xo\bin\" and dvar "load_iw3mvm" is enabled
+> * forced "sv_punkbuster" to 0 (randomly crashed the game)
 
 ### __[Common]__
 > * increased Hunk
@@ -25,8 +26,8 @@
 > * added dvar "r_debugShaderTexcoord" :: show world and model uv's / texcoords
 > * added dvar "r_dumpShaders" :: dump shader binaries at runtime (to iw3xo\shader_dump)
 > * added dvar "r_wireframe_xmodels" and "r_wireframe_world" :: draw xmodels / world surfaces  using their wireframe technique (use r_clear and r_clearcolor to manipulate filling-colors)
-> * added dvar "r_cullWorld" and "r_cullEntities" to disable culling :: can be useful for vertex manipulating shaders (latched dvars, requires a vid_restart)
-> * added dvar "r_drawDynents" :: disable drawing of dynamic entities
+> * ~~added dvar "r_cullWorld" and "r_cullEntities" to disable culling :: can be useful for vertex manipulating shaders (latched dvars, requires a vid_restart)~~ (disabled for now)
+> * ~~added dvar "r_drawDynents" :: disable drawing of dynamic entities~~ (disabled for now)
 > * added dvars to increase rendering buffers such as skinnedCache, smodelCache and various others ("r_buf_" :: make sure to disable r_fastSkin when rocking custom sizes :: disabled by default)
 > * R_MAX_SKINNED_CACHE_VERTICES and TEMP_SKIN_BUF_SIZE warnings are now dynamic and adjust to their respective buffer sizes ^
 
