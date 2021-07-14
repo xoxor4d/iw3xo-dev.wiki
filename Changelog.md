@@ -1,3 +1,27 @@
+<a name="3424"></a>
+## Build [[3424]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3424)
+### __[General]__
+> * added "[DayNightCycle](https://xoxor4d.github.io/projects/cod4-daynight/)" module
+>* fixed structures + general clean-up
+
+### __[Rendering]__
+> * increased main menu fps cap to 125 FPS
+> * fixed in-game fps getting stuck at 500 FPS (Windows 10)
+> * you can now tweak world and weapon fov separately ("cg_fov_tweaks" -> "cg_fov" (world) & "cg_fov_gun")
+> * you can now tweak framefog using "r_fogTweaks" dvars
+
+### __[Menu / Gui]__
+> * fixed a crash when loading a mod from the main menu (changelog related)
+> * refactored devgui tabs
+> * added fov settings to the visual tab
+> * added fog settings to the visual tab
+> * added DayNight cycle tab
+
+### __[Moviemaking]__
+> * dvar "cl_avidemo_streams_viewmodel" should now work as expected
+
+---
+
 <a name="3421"></a>
 ## Build [[3421]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3421)
 ### __[Dependencies]__
