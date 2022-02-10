@@ -8,6 +8,7 @@
 
 loading SP maps:
 - load spmod
+- use gametype `dm`
 - `devmap coup` (or any other sp map)
 
 ---
