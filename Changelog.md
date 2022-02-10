@@ -1,3 +1,17 @@
+<a name="3427"></a>
+## Build [[3427]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3427)
+### __[General]__
+> * make SP maps loadable in MP
+> * add mod __spmod__ (custom map gsc/createfx and globallogic tweaks)
+> * updated iw3xo_xcommon
+> * fix a crash when opening the config tab within the DayAndNight devgui tab
+
+loading SP maps:
+- load spmod
+- `devmap coup` (or any other sp map)
+
+---
+
 <a name="3424"></a>
 ## Build [[3424]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3424)
 ### __[General]__
