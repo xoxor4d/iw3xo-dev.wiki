@@ -1,3 +1,15 @@
+<a name="3428"></a>
+## Build [[3428]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3428)
+### __[General]__
+> * add custom mapEnts for each SP map to _spmod_ (3 dm spawns, global intermission :: dynamically loaded)
+> * fix damage and respawn on SP maps
+> * `scr_testclients` now works on SP maps
+> * intercept and skip a _entity visibility_ check on SP maps (caused a crash when spawning bots)
+> * move MP-SP logic to module "_Map"
+> * slightly modify the map-exporter to export original mapEnts and not the custom ones
+
+---
+
 <a name="3427"></a>
 ## Build [[3427]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3427)
 ### __[General]__
@@ -6,7 +18,7 @@
 > * updated iw3xo_xcommon
 > * fix a crash when opening the config tab within the DayAndNight devgui tab
 
-loading SP maps:
+### Loading SP maps
 - load spmod
 - use gametype `dm`
 - `devmap coup` (or any other sp map)
