@@ -1,3 +1,13 @@
+<a name="3430"></a>
+## Build [[3430]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3430)
+### __[General]__
+> * fix `load_iw3mvm` dvar
+> * proper client versioning and github workflows (nightly builds)
+> * fixed mistakes in vector normalize3 & normalize3_glm (caused a lot of issues especially within movement functions)
+> * devgui tweaks
+
+---
+
 <a name="3428"></a>
 ## Build [[3428]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3428)
 ### __[General]__
