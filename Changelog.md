@@ -1,3 +1,39 @@
+<a name="3490"></a>
+## Build [[3490]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3490)
+### __[General]__
+> * general code cleanup
+> * game input is now getting blocked when an ImGui widget that wants text input is active
+
+### __[RTX Remix related changes]__
+> * changed commandline argument `-no_rtx` to `-rtx`.   
+⚠️ It's now required to run iw3xo with the `-rtx` arg in order to activate rtx-remix modules (use the provided `run_remix.bat`)
+> * removed commandline argument `-no_d3d9_check`
+> * added fixed function rendering of non-batched bsp surfaces (dvar `r_pretess 0`)
+> * added a feature to mark additional user-defined textures as sky (string dvar `rtx_sky_materials` - iw3xo will replace these with a replacement sky texture - same logic as dvar `rtx_hacks` - can be useful for custom maps with custom skyboxes) 
+> * added a proper flashlight that is attached to the gun (`tag_flash`) - can be enabled within the debug light gui category 
+
+---
+
+<a name="3483"></a>
+## Build [[3483]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3483)
+### __[General]__
+> * merged rtx branch into develop (automatically enable rtx modules if a `d3d9.dll` is found in the root dir)
+> * fixed a bug that led to uppercase mod names - `fs_game`
+> * playing demos with a mod that has no `mod.ff` should now work
+
+### __[RTX Remix related changes]__
+> * added commandline argument `-no_rtx` :: disable all rtx modules (useful if you are using a `d3d9.dll` that is not rtx remix)
+> * added commandline argument `-no_d3d9_check` :: active rtx modules even if no d3d9.dll was found (eg: if you are loading remix using asi loader)
+
+---
+
+<a name="3480"></a>
+## Build [[3480-rtx]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3480-rtx)
+### __[RTX Remix only release]__
+> * first rtx branch release including all needed files
+
+---
+
 <a name="3430"></a>
 ## Build [[3430]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3430)
 ### __[General]__
