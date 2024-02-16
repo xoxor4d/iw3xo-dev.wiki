@@ -6,7 +6,7 @@
 
 ### __[RTX Remix related changes]__
 > * changed commandline argument `-no_rtx` to `-rtx`.   
-⚠️ It's now required to run iw3xo with the `-rtx` arg in order to activate rtx-remix modules (use the provided `run_remix.bat`)
+It's now required to run iw3xo with the `-rtx` arg in order to activate rtx-remix modules (use the provided `run_remix.bat`)
 > * removed commandline argument `-no_d3d9_check`
 > * added fixed function rendering of non-batched bsp surfaces (dvar `r_pretess 0`)
 > * added a feature to mark additional user-defined textures as sky (string dvar `rtx_sky_materials` - iw3xo will replace these with a replacement sky texture - same logic as dvar `rtx_hacks` - can be useful for custom maps with custom skyboxes) 
