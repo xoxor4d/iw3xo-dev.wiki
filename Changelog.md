@@ -4,8 +4,6 @@
 > * general code cleanup
 > * game input is now getting blocked when an ImGui widget that wants text input is active
 
-![img](ui_host)
-
 ### __[RTX Remix related changes]__
 > * changed commandline argument `-no_rtx` to `-rtx`.   
 It's now required to run iw3xo with the `-rtx` arg in order to activate rtx-remix modules (use the provided `run_remix.bat`)
