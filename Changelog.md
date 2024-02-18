@@ -1,3 +1,19 @@
+<a name="3495"></a>
+## Build [[3495]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3495)
+### __[General]__
+> * general code cleanup
+> * disable devgui hotkeys on debug builds
+> * fixed an issue with custom fastfile loading
+
+### __[RTX Remix related changes]__
+> * disabled loading of specular and normal maps to declutter the rtx-remix gui
+> * added commandline argument `-load_normal_spec` to re-enable specular and normal map loading
+> * devgui no longer shows features that are not supported when in rtx mode
+> * debug visualization can now be rendered when in rtx mode
+> * main menu :>
+ 
+---
+
 <a name="3490"></a>
 ## Build [[3490]](https://github.com/xoxor4d/iw3xo-dev/releases/tag/3490)
 ### __[General]__
